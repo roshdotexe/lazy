@@ -1,0 +1,83 @@
+.main{
+    display: flex;
+    height: 100vh;
+    background: linear-gradient( to right, red,rgb(255, 115, 0));
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+}
+.nav{
+    width: 100%;
+    height: 50px;
+    padding: 9px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boxNav{
+    background-color: bisque;
+    width: 98%;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+h1{
+    margin: 0;
+    padding: 0px 0px 0px 10px;
+}
+.box{
+    display: flex;
+    width: 98.7%;
+    height: 650px;
+    padding: 0px 10px;
+    gap: 10px;
+
+}
+.sidebar{
+    width: 16%;
+    height: 650px;
+    background-color: bisque;
+    display: flex;
+    border-radius: 15px;
+    
+
+}
+.buttons{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 8px;
+    width: 100%;
+}
+.btn{
+    border-radius: 8px;
+    border: none;
+    padding: 5px;
+    width: 100%;
+}
+
+.btn:hover{
+    background-color: grey;
+    color: aliceblue;
+}
+.tt{
+    margin-right: 12px;
+}
+.btnL{
+    border-radius: 8px;
+    border: none;
+    padding: 5px 26px;
+    width: 100%;
+    background-color: rgb(84, 87, 87);
+    color: aliceblue;
+}
+.content{
+    width: 82%;
+    background-color: bisque;
+    border-radius: 15px;
+    padding: 8px;
+
+}
